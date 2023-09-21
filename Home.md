@@ -1,1 +1,1 @@
-Welcome to the WebSDK_2.0 wiki!
+API文件：[https://cy-li.github.io/WebSDK_2.0/apidoc/#/quickStart](https://cy-li.github.io/WebSDK_2.0/apidoc/#/quickStart)
